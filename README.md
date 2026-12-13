@@ -2,9 +2,6 @@
 # Hi there! Welcome to my GitHub Profile!
 
 I'm **Walid Binsaid Dimao**, an IT Graduate with an interest in **Technical Support and UI/UX Design**.
-
-*Combining technical knowledge and creativity to solve problems and deliver practical technology solutions.*
-
 ---
 
 ### Tech Interests
