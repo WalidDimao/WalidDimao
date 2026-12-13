@@ -1,7 +1,10 @@
 
 # Hi there! Welcome to my GitHub Profile!
 
-I'm **Walid Binsaid Dimao**, an IT Graduate with an interest in **Technical Support and UI/UX Design**.
+I'm **Walid Binsaid Dimao**
+
+an IT Graduate with an interest in **Technical Support and UI/UX Design**.
+
 ---
 
 ### Tech Interests
