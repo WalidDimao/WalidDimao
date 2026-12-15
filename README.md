@@ -1,7 +1,7 @@
 
-# Hi there! Welcome to my GitHub Profile!
+# Hi! Welcome to my GitHub Profile!
 
-I'm **Walid Binsaid Dimao**
+I'm **Walid**
 
 an IT Graduate with an interest in **Technical Support and UI/UX Design**.
 
