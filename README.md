@@ -1,7 +1,7 @@
 
 # Welcome to my GitHub Profile!
 
-Hi!, I'm **Walid**
+Hi, I'm **Walid**
 
 an IT Graduate with an interest in **Technical Support and UI/UX Design**.
 
